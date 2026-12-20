@@ -16,7 +16,7 @@ const portfolio = {
       description: 'I built a basic website from scratch with AI during my summer break before B.Tech. I wanted to understand the structure of a website, and I still use it to practice what I learn.',
       tags: ['Web development', 'AI-assisted learning'],
       label: 'Open website',
-      url: 'https://venkatpavankumarb087.github.io/Website-Organizer/',
+      url: 'https://website-organizer-one.vercel.app/',
       art: 'organizer',
       image: './images/website-organizer-home.png',
       imageAlt: 'Website Organizer homepage screenshot'
