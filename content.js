@@ -18,7 +18,7 @@ const portfolio = {
       label: 'Open website',
       url: 'https://website-organizer-one.vercel.app/',
       art: 'organizer',
-      image: './images/website-organizer-home.png',
+      image: './website-organizer-home.png',
       imageAlt: 'Website Organizer homepage screenshot'
     },
     {
@@ -29,7 +29,7 @@ const portfolio = {
       label: 'Open website',
       url: 'https://cropvision-ai.ai.studio/',
       art: 'crop',
-      image: './images/cropvision-home.png',
+      image: './cropvision-home.png',
       imageAlt: 'CropVision homepage screenshot'
     }
   ]
